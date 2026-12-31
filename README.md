@@ -19,10 +19,10 @@
 
 Software Engineer (State Engineer degree, 2027) who has designed and delivered **5+ full-stack systems on microservices architecture**, including a healthcare platform integrating **10+ AI models**. I own the full chain: API design, Docker, GitHub Actions CI/CD and cloud deployment.
 
-- **Project Management** â€” led two project teams, agile delivery (Scrum / Kanban / Jira)
-- **AI & Agentic AI** â€” AI agents, RAG, NLP, computer vision, model training & evaluation
-- **Mobile & IoT** â€” native Android apps, MQTT, real-time sensor streams, telemetry, monitoring dashboards
-- **Scientific Research** â€” collaborative research experience
+- **Project Management** — led two project teams, agile delivery (Scrum / Kanban / Jira)
+- **AI & Agentic AI** — AI agents, RAG, NLP, computer vision, model training & evaluation
+- **Mobile & IoT** — native Android apps, MQTT, real-time sensor streams, telemetry, monitoring dashboards
+- **Scientific Research** — collaborative research experience
 
 ## Tech Stack
 
@@ -109,19 +109,19 @@ Software Engineer (State Engineer degree, 2027) who has designed and delivered *
 
 | Project | Role | Stack | Highlights |
 | --- | --- | --- | --- |
-| [**Sahtek-Online** â€” Healthcare Platform](https://github.com/pld-organization) | Project Manager | TypeScript Â· NestJS Â· React Â· Android | 8 microservices, native Android app, 10+ AI models (document analysis, medical OCR), Docker + GitHub Actions |
-| [**Medical Internships Platform**](https://github.com/medical-interships) | Project Manager | TypeScript Â· Node.js Â· React Â· Multi-DB | Agile delivery with stakeholder feedback; centralizes internship assignment for medical students |
-| [**AI Agents & Agentic AI**](https://github.com/Sadoune321/RepoAI) | Developer | Python Â· LLMs Â· RAG Â· FastAPI | Agents that plan multi-step tasks, call external tools/APIs and use RAG; served via FastAPI in Docker |
-| [**IoT Organization Simulation**](https://github.com/IoT-org-simulation) Â· [**MedSupply Manager**](https://github.com/MedSupply-Manager) | Developer | Python Â· MQTT Â· Node.js Â· Microservices | Real-time industrial IoT simulator feeding an analytics dashboard; microservice supply-chain system for medical goods |
+| [**Sahtek-Online** — Healthcare Platform](https://github.com/pld-organization) | Project Manager | TypeScript · NestJS · React · Android | 8 microservices, native Android app, 10+ AI models (document analysis, medical OCR), Docker + GitHub Actions |
+| [**Medical Internships Platform**](https://github.com/medical-interships) | Project Manager | TypeScript · Node.js · React · Multi-DB | Agile delivery with stakeholder feedback; centralizes internship assignment for medical students |
+| [**AI Agents & Agentic AI**](https://github.com/Sadoune321/RepoAI) | Developer | Python · LLMs · RAG · FastAPI | Agents that plan multi-step tasks, call external tools/APIs and use RAG; served via FastAPI in Docker |
+| [**IoT Organization Simulation**](https://github.com/IoT-org-simulation) · [**MedSupply Manager**](https://github.com/MedSupply-Manager) | Developer | Python · MQTT · Node.js · Microservices | Real-time industrial IoT simulator feeding an analytics dashboard; microservice supply-chain system for medical goods |
 
 ## Experience
 
-**Software Engineer** Â· KIMPE â€” Algiers, Algeria (2026)
+**Software Engineer** · KIMPE — Algiers, Algeria (2026)
 - Developed and delivered a mobile application, from requirements and API integration to testing and release
 - Collaborated with AI engineers on an AI model: data preparation, training and evaluation
 - Agile workflow: sprints, daily stand-ups, Git branching and code reviews
 
-**IT Network & Security Intern** Â· Houari Boumediene Airport (HBA) â€” Algiers, Algeria (2027, ongoing)
+**IT Network & Security Intern** · Houari Boumediene Airport (HBA) — Algiers, Algeria (2027, ongoing)
 - Analyzed the network and security architecture of a live, high-security environment
 - Monitored critical network systems; applied access control and network segmentation
 
@@ -129,12 +129,12 @@ Software Engineer (State Engineer degree, 2027) who has designed and delivered *
 
 ## Education
 
-**State Engineer Degree â€” Computer Science, Software Engineering** Â· 2022 â€“ 2027  
-UniversitÃ© M'Hamed Bougara, BoumerdÃ¨s, Algeria
+**State Engineer Degree — Computer Science, Software Engineering** · 2022 – 2027  
+Université M'Hamed Bougara, Boumerdès, Algeria
 
 ## Languages
 
-Arabic (Native) Â· French (Good) Â· English (Good)
+Arabic (Native) · French (Good) · English (Good)
 
 ---
 
@@ -145,4 +145,4 @@ Arabic (Native) Â· French (Good) Â· English (Good)
   </picture>
 </p>
 
-<p align="center"><i>Open to backend, full-stack and AI engineering opportunities â€” feel free to reach out.</i></p>
+<p align="center"><i>Open to backend, full-stack and AI engineering opportunities — feel free to reach out.</i></p>
