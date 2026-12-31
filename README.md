@@ -84,16 +84,21 @@ Software Engineer (State Engineer degree, 2027) who has designed and delivered *
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sadoune321&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sadoune321&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img src="https://raw.githubusercontent.com/Sadoune321/Sadoune321/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Sadoune321/Sadoune321/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" />
+  <img src="https://raw.githubusercontent.com/Sadoune321/Sadoune321/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Sadoune321/Sadoune321/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" />
+  <img src="https://raw.githubusercontent.com/Sadoune321/Sadoune321/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Sadoune321&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Sadoune321&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
 </p>
 
 <p align="center">
