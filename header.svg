@@ -1,36 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="854" height="200" viewBox="0 0 854 200" role="img" aria-label="Sadoune Fadjr — Backend &amp; Full-Stack Engineer · AI / Agentic AI · IoT">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A66C2" />
-      <stop offset="1" stop-color="#4B32C3" />
-    </linearGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.12" />
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
-    </linearGradient>
     <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2" />
+      <path d="M34 0H0V34" fill="none" stroke="#12121a" stroke-opacity="0.1" stroke-width="2" />
     </pattern>
   </defs>
-  <rect width="854" height="200" fill="url(#bg)" />
-  <rect width="854" height="200" fill="url(#grid)" />
-  <rect width="854" height="200" fill="url(#fade)" />
-  <g opacity="0.55">
-    <rect x="742" y="34" width="26" height="26" rx="5" transform="rotate(14 755 47)" fill="#c9f53f" stroke="#12121a" stroke-width="2" />
-    <circle cx="82" cy="52" r="16" fill="none" stroke="#12121a" stroke-width="2" />
-    <circle cx="82" cy="52" r="16" fill="#ffffff" fill-opacity="0.22" />
+
+  <rect width="854" height="200" fill="#F5F0E1" />
+
+  <rect x="12" y="12" width="828" height="174" fill="#12121a" />
+  <rect x="4" y="4" width="828" height="174" fill="#F5F0E1" stroke="#12121a" stroke-width="4" />
+  <rect x="6" y="6" width="824" height="170" fill="url(#grid)" />
+
+  <g font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace">
+    <text x="42" y="42" font-size="11" font-weight="700" letter-spacing="2" fill="#12121a" opacity="0.65">// GITHUB PROFILE</text>
   </g>
-  <g id="wave-a" opacity="0.35">
-    <path d="M-40 168 C 120 128, 250 206, 420 164 C 590 122, 720 196, 900 150 L 900 220 L -40 220 Z" fill="#12121a" />
-    <animateTransform attributeName="transform" type="translate" values="0 0; 34 0; 0 0" dur="10s" repeatCount="indefinite" />
+
+  <g font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-weight="900">
+    <text x="40" y="102" font-size="58" letter-spacing="1" fill="#12121a">SADOUNE</text>
+    <rect x="288" y="58" width="236" height="68" fill="#12121a" />
+    <rect x="278" y="48" width="236" height="68" fill="#C9F53F" stroke="#12121a" stroke-width="4" />
+    <text x="298" y="100" font-size="58" letter-spacing="1" fill="#12121a">FADJR</text>
   </g>
-  <g id="wave-b" opacity="0.22">
-    <path d="M-40 188 C 140 152, 300 214, 480 180 C 650 148, 760 206, 900 172 L 900 220 L -40 220 Z" fill="#ffffff" />
-    <animateTransform attributeName="transform" type="translate" values="0 0; -28 0; 0 0" dur="7s" repeatCount="indefinite" />
+
+  <g font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-weight="700">
+    <text x="42" y="152" font-size="15" letter-spacing="0.5" fill="#12121a">// BACKEND &amp; FULL-STACK ENGINEER &#183; AI / AGENTIC AI &#183; IoT</text>
   </g>
-  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
-    <text x="427" y="94" font-size="58" font-weight="800" letter-spacing="-1" fill="#ffffff">Sadoune Fadjr</text>
-    <rect x="365" y="106" width="124" height="7" rx="3" fill="#c9f53f" />
-    <text x="427" y="146" font-size="18" font-weight="600" fill="#e6efff">Backend &amp; Full-Stack Engineer · AI / Agentic AI · IoT</text>
+
+  <g>
+    <circle cx="642" cy="72" r="30" fill="#12121a" />
+    <circle cx="636" cy="66" r="30" fill="#8B6BF7" stroke="#12121a" stroke-width="4" />
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="5s" repeatCount="indefinite" />
+  </g>
+
+  <g>
+    <rect x="738" y="52" width="26" height="26" transform="rotate(14 751 65)" fill="#12121a" />
+    <rect x="732" y="46" width="26" height="26" transform="rotate(14 745 59)" fill="#F5C542" stroke="#12121a" stroke-width="4" />
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 5; 0 0" dur="6s" repeatCount="indefinite" />
+  </g>
+
+  <g>
+    <rect x="726" y="122" width="88" height="28" rx="14" fill="#12121a" />
+    <rect x="720" y="116" width="88" height="28" rx="14" fill="#E36BA8" stroke="#12121a" stroke-width="4" />
+    <animateTransform attributeName="transform" type="translate" values="0 0; 6 0; 0 0" dur="7s" repeatCount="indefinite" />
+  </g>
+
+  <g>
+    <circle cx="586" cy="132" r="11" fill="#12121a" />
+    <circle cx="582" cy="128" r="11" fill="#C9F53F" stroke="#12121a" stroke-width="4" />
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="4.5s" repeatCount="indefinite" />
   </g>
 </svg>
