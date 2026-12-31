@@ -1,107 +1,120 @@
 <img src="https://raw.githubusercontent.com/Sadoune321/Sadoune321/main/header.svg" alt="Sadoune Fadjr — Backend &amp; Full-Stack Engineer · AI / Agentic AI · IoT" width="100%" />
 
 <p align="center">
-  <a href="https://portfilio-dun.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-8B6BF7?style=for-the-badge&logo=vercel&logoColor=12121a" alt="Portfolio" /></a>
-  <img src="https://img.shields.io/badge/OPEN%20TO%20OPPORTUNITIES-C9F53F?style=for-the-badge&logo=target&logoColor=12121a" alt="Open to opportunities" />
-  <img src="https://img.shields.io/badge/ALGIERS%2C%20ALGERIA-12121a?style=for-the-badge&logo=googlemaps&logoColor=C9F53F" alt="Location" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=Backend+%26+Full-Stack+Software+Engineer;AI+%2F+Agentic+AI+Engineer;IoT+%26+Microservices+Builder;Project+Manager+%7C+Scrum+%26+Kanban" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="mailto:sadounefadjre321@gmail.com"><img src="https://img.shields.io/badge/EMAIL-sadounefadjre321%40gmail.com-12121a?style=for-the-badge&logo=gmail&logoColor=C9F53F" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/sadoune-fadjr-bb3643320"><img src="https://img.shields.io/badge/LINKEDIN-Sadoune%20Fadjr-12121a?style=for-the-badge&logo=linkedin&logoColor=C9F53F" alt="LinkedIn" /></a>
-  <a href="https://www.kaggle.com/sadounefadjre"><img src="https://img.shields.io/badge/KAGGLE-sadounefadjre-12121a?style=for-the-badge&logo=kaggle&logoColor=C9F53F" alt="Kaggle" /></a>
-  <a href="https://github.com/Sadoune321"><img src="https://img.shields.io/badge/GITHUB-Sadoune321-12121a?style=for-the-badge&logo=github&logoColor=C9F53F" alt="GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Sadoune321&label=PROFILE%20VIEWS&color=C9F53F&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Sadoune321&label=Profile%20views&color=0A66C2&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Algiers%2C%20Algeria-0A66C2?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+  <a href="mailto:sadounefadjre321@gmail.com"><img src="https://img.shields.io/badge/Email-sadounefadjre321%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/sadoune-fadjr-bb3643320"><img src="https://img.shields.io/badge/LinkedIn-Sadoune%20Fadjr-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/sadounefadjre"><img src="https://img.shields.io/badge/Kaggle-sadounefadjre-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://portfilio-dun.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ---
 
-## ABOUT ME
+## About Me
 
 Software Engineer (State Engineer degree, 2027) who has designed and delivered **5+ full-stack systems on microservices architecture**, including a healthcare platform integrating **10+ AI models**. I own the full chain: API design, Docker, GitHub Actions CI/CD and cloud deployment.
 
-- **PROJECT MANAGEMENT** — led two project teams, agile delivery (Scrum / Kanban / Jira)
-- **AI & AGENTIC AI** — AI agents, RAG, NLP, computer vision, model training & evaluation
-- **MOBILE & IoT** — native Android apps, MQTT, real-time sensor streams, telemetry, monitoring dashboards
-- **SCIENTIFIC RESEARCH** — collaborative research experience
+- **Project Management** — led two project teams, agile delivery (Scrum / Kanban / Jira)
+- **AI & Agentic AI** — AI agents, RAG, NLP, computer vision, model training & evaluation
+- **Mobile & IoT** — native Android apps, MQTT, real-time sensor streams, telemetry, monitoring dashboards
+- **Scientific Research** — collaborative research experience
 
-## TECH STACK
+## Tech Stack
 
-**BACKEND**  
-![NESTJS](https://img.shields.io/badge/NESTJS-12121a?style=flat-square&logo=nestjs&logoColor=C9F53F)
-![NODE.JS](https://img.shields.io/badge/NODE.JS-12121a?style=flat-square&logo=nodedotjs&logoColor=C9F53F)
-![FASTAPI](https://img.shields.io/badge/FASTAPI-12121a?style=flat-square&logo=fastapi&logoColor=C9F53F)
-![PYTHON](https://img.shields.io/badge/PYTHON-12121a?style=flat-square&logo=python&logoColor=C9F53F)
-![REST APIS](https://img.shields.io/badge/REST%20APIS-12121a?style=flat-square&logo=postman&logoColor=C9F53F)
-![MICROSERVICES](https://img.shields.io/badge/MICROSERVICES-12121a?style=flat-square&logo=diagramsdotnet&logoColor=C9F53F)
+**Backend**  
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-005571?style=flat-square&logo=postman&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-4B32C3?style=flat-square&logo=diagramsdotnet&logoColor=white)
 
-**FRONTEND & MOBILE**  
-![REACT](https://img.shields.io/badge/REACT-12121a?style=flat-square&logo=react&logoColor=C9F53F)
-![NEXT.JS](https://img.shields.io/badge/NEXT.JS-12121a?style=flat-square&logo=nextdotjs&logoColor=C9F53F)
-![VUE.JS](https://img.shields.io/badge/VUE.JS-12121a?style=flat-square&logo=vuedotjs&logoColor=C9F53F)
-![TAILWIND CSS](https://img.shields.io/badge/TAILWIND%20CSS-12121a?style=flat-square&logo=tailwindcss&logoColor=C9F53F)
-![ANDROID](https://img.shields.io/badge/ANDROID-12121a?style=flat-square&logo=android&logoColor=C9F53F)
+**Frontend & Mobile**  
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-**AI / AGENTIC AI**  
-![AI AGENTS](https://img.shields.io/badge/AI%20AGENTS-12121a?style=flat-square&logo=openai&logoColor=C9F53F)
-![RAG](https://img.shields.io/badge/RAG-12121a?style=flat-square&logo=langchain&logoColor=C9F53F)
-![SPACY](https://img.shields.io/badge/SPACY-12121a?style=flat-square&logo=spacy&logoColor=C9F53F)
-![NLTK](https://img.shields.io/badge/NLTK-12121a?style=flat-square&logo=python&logoColor=C9F53F)
-![TENSORFLOW](https://img.shields.io/badge/TENSORFLOW-12121a?style=flat-square&logo=tensorflow&logoColor=C9F53F)
-![PYTORCH](https://img.shields.io/badge/PYTORCH-12121a?style=flat-square&logo=pytorch&logoColor=C9F53F)
+**AI / Agentic AI**  
+![AI Agents](https://img.shields.io/badge/AI%20Agents-412991?style=flat-square&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF6F00?style=flat-square&logo=langchain&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLTK-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
 **IoT**  
-![MQTT](https://img.shields.io/badge/MQTT-12121a?style=flat-square&logo=mqtt&logoColor=C9F53F)
-![MOSQUITTO](https://img.shields.io/badge/MOSQUITTO-12121a?style=flat-square&logo=eclipsemosquitto&logoColor=C9F53F)
-![NODE.JS](https://img.shields.io/badge/NODE.JS-12121a?style=flat-square&logo=nodedotjs&logoColor=C9F53F)
-![PYTHON](https://img.shields.io/badge/PYTHON-12121a?style=flat-square&logo=python&logoColor=C9F53F)
-![REAL-TIME SENSOR STREAMS](https://img.shields.io/badge/REAL--TIME%20SENSOR%20STREAMS-12121a?style=flat-square&logo=apachekafka&logoColor=C9F53F)
-![TELEMETRY](https://img.shields.io/badge/TELEMETRY-12121a?style=flat-square&logo=thingspeak&logoColor=C9F53F)
-![MONITORING DASHBOARDS](https://img.shields.io/badge/MONITORING%20DASHBOARDS-12121a?style=flat-square&logo=grafana&logoColor=C9F53F)
-![IoT SIMULATION](https://img.shields.io/badge/IoT%20SIMULATION-12121a?style=flat-square&logo=internetcomputer&logoColor=C9F53F)
-![MICROSERVICES](https://img.shields.io/badge/MICROSERVICES-12121a?style=flat-square&logo=diagramsdotnet&logoColor=C9F53F)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+![Mosquitto](https://img.shields.io/badge/MQTT%20Broker-Mosquitto-3C5280?style=flat-square&logo=eclipsemosquitto&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Real-Time Sensor Data](https://img.shields.io/badge/Real--Time%20Sensor%20Streams-0A66C2?style=flat-square&logo=apachekafka&logoColor=white)
+![Telemetry](https://img.shields.io/badge/Telemetry-4B32C3?style=flat-square&logo=thingspeak&logoColor=white)
+![Monitoring Dashboards](https://img.shields.io/badge/Monitoring%20Dashboards-F46800?style=flat-square&logo=grafana&logoColor=white)
+![IoT Simulation](https://img.shields.io/badge/IoT%20Simulation-009FDA?style=flat-square&logo=internetcomputer&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-4B32C3?style=flat-square&logo=diagramsdotnet&logoColor=white)
 
-**CLOUD & DEVOPS**  
-![DOCKER](https://img.shields.io/badge/DOCKER-12121a?style=flat-square&logo=docker&logoColor=C9F53F)
-![DOCKER COMPOSE](https://img.shields.io/badge/DOCKER%20COMPOSE-12121a?style=flat-square&logo=docker&logoColor=C9F53F)
-![GITHUB ACTIONS](https://img.shields.io/badge/GITHUB%20ACTIONS-12121a?style=flat-square&logo=githubactions&logoColor=C9F53F)
-![GIT](https://img.shields.io/badge/GIT-12121a?style=flat-square&logo=git&logoColor=C9F53F)
+**Cloud & DevOps**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**DATABASES**  
-![POSTGRESQL](https://img.shields.io/badge/POSTGRESQL-12121a?style=flat-square&logo=postgresql&logoColor=C9F53F)
-![MYSQL](https://img.shields.io/badge/MYSQL-12121a?style=flat-square&logo=mysql&logoColor=C9F53F)
-![MONGODB](https://img.shields.io/badge/MONGODB-12121a?style=flat-square&logo=mongodb&logoColor=C9F53F)
-![REDIS](https://img.shields.io/badge/REDIS-12121a?style=flat-square&logo=redis&logoColor=C9F53F)
-![HADOOP](https://img.shields.io/badge/HADOOP-12121a?style=flat-square&logo=apachehadoop&logoColor=C9F53F)
+**Databases**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
 
-**MANAGEMENT**  
-![JIRA](https://img.shields.io/badge/JIRA-12121a?style=flat-square&logo=jira&logoColor=C9F53F)
-![SCRUM](https://img.shields.io/badge/SCRUM-12121a?style=flat-square&logo=scrumalliance&logoColor=C9F53F)
-![KANBAN](https://img.shields.io/badge/KANBAN-12121a?style=flat-square&logo=trello&logoColor=C9F53F)
-![AGILE](https://img.shields.io/badge/AGILE-12121a?style=flat-square&logo=agile&logoColor=C9F53F)
-![PROJECT MANAGEMENT](https://img.shields.io/badge/PROJECT%20MANAGEMENT-12121a?style=flat-square&logo=target&logoColor=C9F53F)
-![TEAM LEADERSHIP](https://img.shields.io/badge/TEAM%20LEADERSHIP-12121a?style=flat-square&logo=googlechat&logoColor=C9F53F)
+**Management**  
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=flat-square&logo=scrumalliance&logoColor=white)
+![Kanban](https://img.shields.io/badge/Kanban-0052CC?style=flat-square&logo=trello&logoColor=white)
+![Agile](https://img.shields.io/badge/Agile-FF6F00?style=flat-square&logo=agile&logoColor=white)
+![Project Management](https://img.shields.io/badge/Project%20Management-4B32C3?style=flat-square&logo=target&logoColor=white)
+![Team Leadership](https://img.shields.io/badge/Team%20Leadership-EA4335?style=flat-square&logo=googlechat&logoColor=white)
 
-## STATS
+## GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sadoune321&background=F5F0E1&border=12121a&stroke=12121a&ring=8B6BF7&fire=8B6BF7&currStreakNum=12121a&sideNums=12121a&currStreakLabel=12121a&sideLabels=12121a&dates=444444&hide_border=false&border_radius=10" alt="GitHub streak" />
+  <img src="https://cdn.jsdelivr.net/gh/Sadoune321/Sadoune321@main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sadoune321&bg_color=F5F0E1&color=12121a&line=8B6BF7&point=12121a&area=true&area_color=C9F53F&title_color=12121a&hide_border=false&custom_title=CONTRIBUTION%20ACTIVITY" alt="Contribution activity graph" />
+  <img src="https://cdn.jsdelivr.net/gh/Sadoune321/Sadoune321@main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" />
+  <img src="https://cdn.jsdelivr.net/gh/Sadoune321/Sadoune321@main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" />
 </p>
 
-## FEATURED PROJECTS
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/Sadoune321/Sadoune321@main/profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" />
+  <img src="https://cdn.jsdelivr.net/gh/Sadoune321/Sadoune321@main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
+</p>
 
-| PROJECT | ROLE | STACK | HIGHLIGHTS |
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Sadoune321&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sadoune321&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Activity graph" />
+</p>
+
+## Featured Projects
+
+| Project | Role | Stack | Highlights |
 | --- | --- | --- | --- |
 | [**Sahtek-Online** — Healthcare Platform](https://github.com/pld-organization) | Project Manager | TypeScript · NestJS · React · Android | 8 microservices, native Android app, 10+ AI models (document analysis, medical OCR), Docker + GitHub Actions |
 | [**Medical Internships Platform**](https://github.com/medical-interships) | Project Manager | TypeScript · Node.js · React · Multi-DB | Agile delivery with stakeholder feedback; centralizes internship assignment for medical students |
 | [**AI Agents & Agentic AI**](https://github.com/Sadoune321/RepoAI) | Developer | Python · LLMs · RAG · FastAPI | Agents that plan multi-step tasks, call external tools/APIs and use RAG; served via FastAPI in Docker |
 | [**IoT Organization Simulation**](https://github.com/IoT-org-simulation) · [**MedSupply Manager**](https://github.com/MedSupply-Manager) | Developer | Python · MQTT · Node.js · Microservices | Real-time industrial IoT simulator feeding an analytics dashboard; microservice supply-chain system for medical goods |
 
-## EXPERIENCE
+## Experience
 
 **Software Engineer** · KIMPE — Algiers, Algeria (2026)
 - Developed and delivered a mobile application, from requirements and API integration to testing and release
@@ -114,12 +127,12 @@ Software Engineer (State Engineer degree, 2027) who has designed and delivered *
 
 **Scientific Research Collaboration**
 
-## EDUCATION
+## Education
 
 **State Engineer Degree — Computer Science, Software Engineering** · 2022 – 2027  
 Université M'Hamed Bougara, Boumerdès, Algeria
 
-## LANGUAGES
+## Languages
 
 Arabic (Native) · French (Good) · English (Good)
 
