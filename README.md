@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:4B32C3&height=200&section=header&text=Sadoune%20Fadjr&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%26%20Full-Stack%20Engineer%20%C2%B7%20AI%20%2F%20Agentic%20AI%20%C2%B7%20IoT&descAlignY=58&descSize=18" alt="Sadoune Fadjr" />
+<img src="https://raw.githubusercontent.com/Sadoune321/Sadoune321/main/header.svg" alt="Sadoune Fadjr — Backend &amp; Full-Stack Engineer · AI / Agentic AI · IoT" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=Backend+%26+Full-Stack+Software+Engineer;AI+%2F+Agentic+AI+Engineer;IoT+%26+Microservices+Builder;Project+Manager+%7C+Scrum+%26+Kanban" alt="Typing SVG" />
