@@ -1,7 +1,11 @@
-<h1 align="center">Sadoune Fadjr</h1>
-<p align="center"><b>Backend &amp; Full-Stack Software Engineer · AI / Agentic AI · IoT</b></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:4B32C3&height=200&section=header&text=Sadoune%20Fadjr&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%26%20Full-Stack%20Engineer%20%C2%B7%20AI%20%2F%20Agentic%20AI%20%C2%B7%20IoT&descAlignY=58&descSize=18" alt="Sadoune Fadjr" />
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=Backend+%26+Full-Stack+Software+Engineer;AI+%2F+Agentic+AI+Engineer;IoT+%26+Microservices+Builder;Project+Manager+%7C+Scrum+%26+Kanban" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sadoune321&label=Profile%20views&color=0A66C2&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/badge/Algiers%2C%20Algeria-0A66C2?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
   <a href="mailto:sadounefadjre321@gmail.com"><img src="https://img.shields.io/badge/Email-sadounefadjre321%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/sadoune-fadjr-bb3643320"><img src="https://img.shields.io/badge/LinkedIn-Sadoune%20Fadjr-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -15,9 +19,9 @@
 
 Software Engineer (State Engineer degree, 2027) who has designed and delivered **5+ full-stack systems on microservices architecture**, including a healthcare platform integrating **10+ AI models**. I own the full chain: API design, Docker, GitHub Actions CI/CD and cloud deployment.
 
-- **Project Management** — led two project teams, agile delivery (Scrum / Kanban)
+- **Project Management** — led two project teams, agile delivery (Scrum / Kanban / Jira)
 - **AI & Agentic AI** — AI agents, RAG, NLP, computer vision, model training & evaluation
-- **Mobile & IoT** — native Android apps, MQTT, real-time sensor streams, dashboards
+- **Mobile & IoT** — native Android apps, MQTT, real-time sensor streams, telemetry, monitoring dashboards
 - **Scientific Research** — collaborative research experience
 
 ## Tech Stack
@@ -47,6 +51,14 @@ Software Engineer (State Engineer degree, 2027) who has designed and delivered *
 
 **IoT**  
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+![Mosquitto](https://img.shields.io/badge/MQTT%20Broker-Mosquitto-3C5280?style=flat-square&logo=eclipsemosquitto&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Real-Time Sensor Data](https://img.shields.io/badge/Real--Time%20Sensor%20Streams-0A66C2?style=flat-square&logo=apachekafka&logoColor=white)
+![Telemetry](https://img.shields.io/badge/Telemetry-4B32C3?style=flat-square&logo=thingspeak&logoColor=white)
+![Monitoring Dashboards](https://img.shields.io/badge/Monitoring%20Dashboards-F46800?style=flat-square&logo=grafana&logoColor=white)
+![IoT Simulation](https://img.shields.io/badge/IoT%20Simulation-009FDA?style=flat-square&logo=internetcomputer&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-4B32C3?style=flat-square&logo=diagramsdotnet&logoColor=white)
 
 **Cloud & DevOps**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -62,8 +74,31 @@ Software Engineer (State Engineer degree, 2027) who has designed and delivered *
 ![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
 
 **Management**  
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=flat-square&logo=scrumalliance&logoColor=white)
 ![Kanban](https://img.shields.io/badge/Kanban-0052CC?style=flat-square&logo=trello&logoColor=white)
+![Agile](https://img.shields.io/badge/Agile-FF6F00?style=flat-square&logo=agile&logoColor=white)
+![Project Management](https://img.shields.io/badge/Project%20Management-4B32C3?style=flat-square&logo=target&logoColor=white)
+![Team Leadership](https://img.shields.io/badge/Team%20Leadership-EA4335?style=flat-square&logo=googlechat&logoColor=white)
+
+## GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sadoune321&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sadoune321&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Sadoune321&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Sadoune321&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sadoune321&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Activity graph" />
+</p>
 
 ## Featured Projects
 
@@ -97,5 +132,12 @@ Université M'Hamed Bougara, Boumerdès, Algeria
 Arabic (Native) · French (Good) · English (Good)
 
 ---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sadoune321/Sadoune321/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Sadoune321/Sadoune321/output/snake.svg" alt="Contribution snake animation" />
+  </picture>
+</p>
 
 <p align="center"><i>Open to backend, full-stack and AI engineering opportunities — feel free to reach out.</i></p>
